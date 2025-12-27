@@ -1,0 +1,134 @@
+/* Center page */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f2f2f2;
+  font-family: sans-serif;
+}
+
+/* Wrapper */
+.toggle-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Outer box */
+.toggle-box {
+  width: 220px;
+  aspect-ratio: 16 / 9;
+  background: #ebe6ef;
+  border-radius: 14px;
+  border: 4px solid #121331;
+  transition: background 0.4s ease;
+}
+
+.toggle-box.active {
+  background: #3a3347;
+}
+
+/* Inner row */
+.toggle-row {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+}
+
+/* Left dot */
+.dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 4px solid #121331;
+}
+
+/* Lever */
+.lever {
+  flex: 1;
+  height: 42px;
+  border: 4px solid #121331;
+  border-radius: 6px;
+  cursor: pointer;
+  overflow: hidden;
+  position: relative;
+  transition: transform 0.4s ease;
+}
+
+.lever input {
+  display: none;
+}
+
+/* Lever flip */
+.lever.flip {
+  transform: scaleX(-1);
+}
+
+/* Lever body */
+.lever-body {
+  width: 100%;
+  height: 100%;
+  background: #f24c00;
+  position: relative;
+}
+
+/* Arrow */
+.arrow {
+  width: 0;
+  height: 0;
+  border-left: 24px solid transparent;
+  border-right: 24px solid transparent;
+  border-top: 20px solid #121331;
+  position: absolute;
+  top: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.arrow-inner {
+  position: absolute;
+  top: -15px;
+  left: -18px;
+  width: 0;
+  height: 0;
+  border-left: 18px solid transparent;
+  border-right: 18px solid transparent;
+  border-top: 15px solid #e44901;
+}
+
+/* Panels */
+.panel {
+  position: absolute;
+  top: 8px;
+  height: 32px;
+  border-bottom: 4px solid #121331;
+}
+
+.panel.left {
+  width: 24px;
+  left: 0;
+  background: #f24c00;
+  border-right: 2px solid #121331;
+  transform: skewY(39deg);
+}
+
+.panel.right {
+  width: 25px;
+  left: 24px;
+  background: #c44002;
+  border-left: 2px solid #121331;
+  border-right: 4px solid #121331;
+  transform: skewY(-39deg);
+}
+
+/* Right line */
+.line {
+  width: 24px;
+  height: 6px;
+  background: #121331;
+  border-radius: 10px;
+}
